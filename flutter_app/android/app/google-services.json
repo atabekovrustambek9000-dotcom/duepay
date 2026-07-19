@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "592653994818",
+    "project_id": "xanzo-9f9c2",
+    "storage_bucket": "xanzo-9f9c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592653994818:android:3a112fd79e201fdb1556db",
+        "android_client_info": {
+          "package_name": "com.xanzu.tdevs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc1SYsjPBEgagzJK-DPZjH5tRpEVrE5lU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

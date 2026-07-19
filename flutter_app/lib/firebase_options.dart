@@ -1,0 +1,57 @@
+import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
+import 'package:flutter/foundation.dart'
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
+
+class DefaultFirebaseOptions {
+  static FirebaseOptions get currentPlatform {
+    if (kIsWeb) {
+      throw UnsupportedError(
+        'DefaultFirebaseOptions have not been configured for web - '
+        'you can reconfigure this by running the FlutterFire CLI again.',
+      );
+    }
+    switch (defaultTargetPlatform) {
+      case TargetPlatform.android:
+        return android;
+      case TargetPlatform.iOS:
+        return ios;
+      case TargetPlatform.macOS:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for macos - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      case TargetPlatform.windows:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for windows - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      case TargetPlatform.linux:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for linux - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      default:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions are not supported for this platform.',
+        );
+    }
+  }
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyBc1SYsjPBEgagzJK-DPZjH5tRpEVrE5lU',
+    appId: '1:592653994818:android:3a112fd79e201fdb1556db',
+    messagingSenderId: '592653994818',
+    projectId: 'xanzo-9f9c2',
+    storageBucket: 'xanzo-9f9c2.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyDWDNqdwMwwDPRtLyc_0xMmQg9NAQY6My8',
+    appId: '1:592653994818:ios:048d7dacfcdea57c1556db',
+    messagingSenderId: '592653994818',
+    projectId: 'xanzo-9f9c2',
+    storageBucket: 'xanzo-9f9c2.firebasestorage.app',
+    iosBundleId: 'com.xanzu.tdevs',
+  );
+
+}

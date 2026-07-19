@@ -1,0 +1,15 @@
+node_modules/
+.next/
+vendor/
+.env
+.env.*
+!.env.example
+*.zip
+.cache/
+.local/
+.upm/
+attached_assets/
+screenshots/
+*.log
+.DS_Store
+frontend/frontend/
